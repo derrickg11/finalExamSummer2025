@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Final Exam Week Planner</title>
+  <style>
+    :root {
+      --bg: #f9f9fb;
+      --text: #333;
+      --table-header: #f0f4f8;
+      --highlight: #eef6ff;
+      --accent: #4a90e2;
+      --alt-row: #f9f9f9;
+    }
+
+    body.dark {
+      --bg: #121212;
+      --text: #eaeaea;
+      --table-header: #1f1f1f;
+      --highlight: #2a2a2a;
+      --accent: #90caf9;
+      --alt-row: #1a1a1a;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      padding: 20px;
+      max-width: 960px;
+      margin: auto;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      background-color: var(--accent);
+      color: white;
+      padding: 10px;
+      border-radius: 6px;
+      margin-top: 40px;
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+    }
+
+    th, td {
+      border: 1px solid #444;
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--table-header);
+    }
+
+    tr:nth-child(even) td {
+      background-color: var(--alt-row);
+    }
+
+    tr:hover td {
+      background-color: var(--highlight);
+    }
+
+    .checkbox-time {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    input[type="checkbox"] {
+      transform: scale(1.3);
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    /* Toggle Switch */
+    .toggle-container {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .toggle-container input[type="checkbox"] {
+      display: none;
+    }
+
+    .toggle-label {
+      display: inline-block;
+      cursor: pointer;
+      padding: 10px 20px;
+      background-color: var(--accent);
+      color: white;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .toggle-label:hover {
+      background-color: #3a7bd5;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 10px;
+      }
+    }
+   
+  </style>
+</head>
+<body>
+
+<h1>📅 Final Exam Week Planner</h1>
+
+  <div class="toggle-container">
+    <input type="checkbox" id="theme-toggle">
+    <label class="toggle-label" for="theme-toggle">🌙 Toggle Dark Mode</label>
+  </div>
+
+
+
+<!-- Template for Each Day -->
+<h2>Thursday, Aug 7</h2>
+<table>
+  <tr><th>Time</th><th>Task</th></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 7:30–8:00 PM</td><td>Dinner, refresh</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 8:00–9:30 PM</td><td>Review both exams, ID weak areas</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 9:30–10:15 PM</td><td>Flashcards or summary sheet prep</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 10:15–11:30 PM</td><td>Wind down</td></tr>
+</table>
+
+<h2>Friday, Aug 8</h2>
+<table>
+  <tr><th>Time</th><th>Task</th></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 8:00–9:00 AM</td><td>Wake, breakfast, stretch</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 9:00–11:00 AM</td><td>Study: Exam A (theory + notes)</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 11:15–1:00 PM</td><td>Study: Exam B (practice problems)</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 1:00–2:00 PM</td><td>Lunch</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 2:00–4:00 PM</td><td>Gym + shower</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 4:00–6:00 PM</td><td>Flashcards / active recall</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 6:00–7:00 PM</td><td>Dinner</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 7:00–9:00 PM</td><td>Timed mini-quiz</td></tr>
+</table>
+
+
+<h2>Saturday, Aug 9</h2>
+<table>
+  <tr><th>Time</th><th>Task</th></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 9:00–11:00 AM</td><td>Study: Exam B (weak topics)</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 11:00–2:00 PM</td><td>Swim + Lunch</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 2:00–4:00 PM</td><td>Mock Exam A (timed)</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 4:00–6:00 PM</td><td>Review errors</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 7:00–9:00 PM</td><td>Exam B practice set</td></tr>
+</table>
+
+<h2>Sunday, Aug 10 (Rest Day)</h2>
+<table>
+  <tr><th>Time</th><th>Task</th></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 10:00–12:00 PM</td><td>Optional flashcards or review podcast</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 12:00–6:00 PM</td><td>Free time</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 6:00–8:00 PM</td><td>Organize notes for next days</td></tr>
+</table>
+
+<h2>Monday, Aug 11</h2>
+<table>
+  <tr><th>Time</th><th>Task</th></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 9:00–11:00 AM</td><td>Exam A: Hardest topics</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 11:00–1:00 PM</td><td>Exam B: Practice problems</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 2:00–4:00 PM</td><td>2km run + cool down</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 4:00–6:00 PM</td><td>Flashcard review</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 8:00–10:00 PM</td><td>Practice Qs for both exams</td></tr>
+</table>
+
+<h2>Tuesday, Aug 12</h2>
+<table>
+  <tr><th>Time</th><th>Task</th></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 8:00–10:00 AM</td><td>Gym + shower</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 10:00–12:00 PM</td><td>Exam B review (timed)</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 2:00–4:00 PM</td><td>Exam A review</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 4:00–6:00 PM</td><td>2km run</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 8:00–10:30 PM</td><td>Mock review or full recall</td></tr>
+</table>
+
+<h2>Wednesday, Aug 13</h2>
+<table>
+  <tr><th>Time</th><th>Task</th></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 9:00–11:00 AM</td><td>Final review: summary sheets only</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 11:00–1:00 PM</td><td>Exam B: Final drills</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 2:00–3:00 PM</td><td>2km run (optional)</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 6:00–8:00 PM</td><td>Pack, prep, relax</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 10:30 PM</td><td>Sleep early!</td></tr>
+</table>
+
+
+<!-- Repeat for each day like above -->
+
+<h2>Thursday, Aug 14 – Final Exam Day 🎯</h2>
+<table>
+  <tr><th>Time</th><th>Task</th></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 7:00–8:00 AM</td><td>Wake, shower, light breakfast</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 8:30–11:30 AM</td><td>✅ Calculus 2 Final Exam</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 12:00–1:30 PM</td><td>Lunch + walk</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 1:30–2:30 PM</td><td>Final review: CSIS 1280</td></tr>
+  <tr><td class="checkbox-time"><input type="checkbox"> 3:30–6:30 PM</td><td>✅ CSIS 1280 Final Exam</td></tr>
+</table>
+
+
+
+
+  <script>
+    // DARK MODE TOGGLE
+  const themeToggle = document.getElementById("theme-toggle");
+  themeToggle.addEventListener("change", () => {
+    document.body.classList.toggle("dark");
+    localStorage.setItem("darkMode", document.body.classList.contains("dark"));
+  });
+
+
+    // APPLY SAVED DARK MODE
+  if (localStorage.getItem("darkMode") === "true") {
+    document.body.classList.add("dark");
+    themeToggle.checked = true;
+  }
+
+  // LOCAL STORAGE FOR CHECKBOXES
+    const checkboxes = document.querySelectorAll("input[type='checkbox']");
+  checkboxes.forEach((box) => {
+    const id = box.id;
+    if (id) {
+      const saved = localStorage.getItem(id);
+      if (saved === "true") {
+        box.checked = true;
+      }
+      box.addEventListener("change", () => {
+        localStorage.setItem(id, box.checked);
+      });
+    }
+  });
+  </script>
+</body>
+</html>
